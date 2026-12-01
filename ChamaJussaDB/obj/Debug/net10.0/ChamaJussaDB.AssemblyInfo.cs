@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChamaJussaDB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e9d15bdd361af84765d13fee57451b453ccd3e41")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChamaJussaDB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChamaJussaDB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
